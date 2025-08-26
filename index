@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr Alexandre Mattei – Profilage physiologique à Bastia</title>
+  <meta name="description" content="Tests de profilage physiologique à Bastia : VO₂max, lactate, oxymétrie musculaire. Sur terrain, à domicile ou au cabinet. Recommandations d'entraînement personnalisées.">
+  <meta name="format-detection" content="telephone=no">
+  <style>
+    :root{--bg:#0f1115;--card:#171A21;--ink:#EAEFF7;--muted:#B9C3D3;--accent:#48D597;--accent-2:#4AB8FF;--shadow:0 10px 30px rgba(0,0,0,.25);--radius:14px}
+    *{box-sizing:border-box} html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;line-height:1.55}
+    a{color:var(--accent-2);text-decoration:none} a:hover{text-decoration:underline}
+    header{position:sticky;top:0;z-index:40;background:rgba(15,17,21,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px} .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700}
+    .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:#0b0e13;font-weight:900;box-shadow:var(--shadow)}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0} nav a{color:var(--ink);opacity:.9}
+    .cta{background:var(--accent);color:#0b0e13;border:none;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer}
+    .cta:hover{filter:brightness(1.05)}
+    /* hero */
+    .hero{min-height:72vh;display:grid;align-items:end;background-image:linear-gradient(to top, rgba(15,17,21,0.8), rgba(15,17,21,0.2)), url('hero.jpg');background-size:cover;background-position:center}
+    .hero-inner{padding:70px 0 30px}
+    .hero-card{max-width:720px;background:rgba(23,26,33,.78);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    h1{font-size:42px;line-height:1.1;margin:0 0 10px} .lead{font-size:18px;color:var(--muted);margin:0 0 22px}
+    .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .pill{border:1px solid rgba(255,255,255,.12);padding:8px 12px;border-radius:999px;color:var(--ink);font-size:14px;background:rgba(255,255,255,.04)}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .stat{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:16px}
+    .stat .kpi{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);padding:16px;border-radius:12px}
+    .kpi b{display:block;font-size:22px}
+    section{padding:54px 0} h2{font-size:28px;margin:0 0 12px} .muted{color:var(--muted)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .service{padding:20px} .service h3{margin:8px 0} .price{font-size:26px;font-weight:800;margin:10px 0}
+    .badge{display:inline-block;font-size:12px;padding:5px 9px;border-radius:999px;background:rgba(72,213,151,.18);border:1px solid rgba(72,213,151,.5);color:#b7ffe1;margin-left:8px;vertical-align:middle}
+    .steps{counter-reset:step} .step{padding:18px;border-left:3px solid rgba(255,255,255,.08);position:relative}
+    .step:before{counter-increment:step;content:counter(step);position:absolute;left:-18px;top:18px;background:var(--accent-2);color:#071018;font-weight:800;border-radius:999px;width:28px;height:28px;display:grid;place-items:center}
+    details{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 16px} details+details{margin-top:10px} summary{cursor:pointer;font-weight:700}
+    form{display:grid;gap:12px} input,textarea,select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#0c0e12;color:var(--ink)}
+    label{font-size:14px;color:var(--muted)} .notice{font-size:12px;color:var(--muted)}
+    footer{padding:28px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+    @media (max-width:900px){.grid-3,.grid-2{grid-template-columns:1fr} nav ul{display:none} h1{font-size:34px}}
+    img{max-width:100%;border-radius:12px}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MedicalClinic","name":"Dr Alexandre Mattei – Profilage physiologique","medicalSpecialty":["SportsMedicine","GeneralPractice"],"address":{"@type":"PostalAddress","addressLocality":"Bastia","addressRegion":"Corse","addressCountry":"FR"},"priceRange":"€€","description":"Profilage physiologique à Bastia : VO₂max, lactates, oxymétrie musculaire (NIRS). Tests sur terrain, à domicile ou au cabinet.","areaServed":"Bastia et Corse","openingHours":"Mo-Fr 09:00-19:00"}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav" role="navigation" aria-label="Navigation principale">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">AM</div>
+        <span>Dr Alexandre Mattei – Profilage physiologique</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#prestations">Prestations</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#deroule">Déroulé</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">Prendre rendez-vous</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-card">
+          <h1>Profilage physiologique à Bastia<br>pour optimiser vos performances</h1>
+          <p class="lead">Médecin généraliste spécialisé en profilage physiologique. Tests <b>VO₂max</b>, <b>lactate</b> et <b>oxymétrie musculaire (NIRS)</b>, réalisés <b>sur terrain</b>, <b>à domicile</b> ou <b>au cabinet</b>. Un rapport clair avec des recommandations concrètes pour vos axes de travail.</p>
+          <div class="pills" aria-label="Points clés">
+            <span class="pill">Tests sur vélo, course, trail…</span>
+            <span class="pill">Rapport exploitable + zones</span>
+            <span class="pill">Sécurité & expertise médicale</span>
+            <span class="pill">RDV sous 2 semaines*</span>
+          </div>
+          <p class="notice">*Sous réserve de disponibilités.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="prestations">
+      <div class="wrap">
+        <h2>Prestations</h2>
+        <p class="muted">Choisissez la formule adaptée à votre objectif. Toutes les prestations incluent un entretien médical préalable et des consignes de préparation.</p>
+        <div class="grid-3">
+          <article class="card service">
+            <h3>Profilage complet <span class="badge">Recommandé</span></h3>
+            <p>Évaluation complète : VO₂max, courbe lactate, oxymétrie musculaire (NIRS) et analyse ventilatoire. Tests réalisables sur terrain, à domicile ou au cabinet selon votre sport.</p>
+            <ul>
+              <li>Détermination des <b>zones d’entraînement</b></li>
+              <li>Identification des <b>limiteurs physiologiques</b></li>
+              <li>Rapport détaillé + <b>plan d’actions</b> personnalisé</li>
+            </ul>
+            <p class="price" id="tarifs">285&nbsp;€</p>
+            <a class="cta" href="#contact" aria-label="Réserver un profilage complet">Je réserve</a>
+          </article>
+          <article class="card service">
+            <h3>Profilage lactate</h3>
+            <p>Mesure des lactates capillaires par paliers pour déterminer vos seuils, vos zones et votre capacité à soutenir l’effort.</p>
+            <ul>
+              <li>Seuil 1 / Seuil 2 / MLSS (estimation)</li>
+              <li>Zones d’intensité individualisées</li>
+              <li>Court rapport de recommandations</li>
+            </ul>
+            <p class="price">185&nbsp;€</p>
+            <a class="cta" href="#contact" aria-label="Réserver un profilage lactate">Je réserve</a>
+          </article>
+          <article class="card service">
+            <h3>Suivi & consultation</h3>
+            <p>Entretien de suivi (30–45&nbsp;min) pour ajuster la charge, interpréter vos données récentes (montre/GPS), et adapter vos axes de travail.</p>
+            <ul>
+              <li>Analyse des séances & fatigue</li>
+              <li>Ajustement des zones si besoin</li>
+              <li>Questions & réponses</li>
+            </ul>
+            <p class="price">Sur devis</p>
+            <a class="cta" href="#contact">Me contacter</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="deroule">
+      <div class="wrap">
+        <h2>Déroulé d’un profilage</h2>
+        <div class="grid-2 steps">
+          <div class="card step">
+            <h3>1. Échange & préparation</h3>
+            <p>Questionnaire santé, historique d’entraînement, objectifs. Consignes : sommeil, hydratation, éviter alcool et efforts intenses 24–48h avant, venir avec tenue/matériel.</p>
+          </div>
+          <div class="card step">
+            <h3>2. Tests</h3>
+            <p>Échauffement guidé puis protocole par paliers progressifs. Mesures en continu (ventilation/FC/NIRS) et prélèvements capillaires pour le lactate.</p>
+          </div>
+          <div class="card step">
+            <h3>3. Analyse</h3>
+            <p>Traitement des données, détermination VO₂max, seuils, cinétiques d’oxygénation, et identification des limitateurs (cardio-respiratoire, périphérique, métabolique).</p>
+          </div>
+          <div class="card step">
+            <h3>4. Restitution & plan d’actions</h3>
+            <p>Compte-rendu clair avec vos zones et des recommandations ciblées (endurance, V̇O₂, tolérance lactate, force/endurance, récupération).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <div class="wrap">
+        <h2>À propos</h2>
+        <div class="grid-2">
+          <div class="card" style="padding:18px">
+            <img src="portrait.jpg" alt="Portrait du Dr Alexandre Mattei, médecin généraliste à Bastia">
+            <p><b>Dr Alexandre Mattei</b>, médecin généraliste à Bastia, formé au profilage physiologique de l’athlète. Mon approche : des <b>mesures objectives</b>, une <b>analyse pédagogique</b> et des <b>recommandations actionnables</b>.</p>
+            <ul>
+              <li>Matériel : analyse des gaz, lactatomètre, capteurs d’oxymétrie musculaire (NIRS).</li>
+              <li>Sur terrain (piste/route), à domicile ou au cabinet.</li>
+              <li>Compte-rendu clair et exploitable par l’athlète et/ou l’entraîneur.</li>
+            </ul>
+          </div>
+          <div class="card" style="padding:18px">
+            <h3>Coordonnées</h3>
+            <p class="muted">Adresse (cabinet) : Maison de santé Bastia, Chemin Agliani, 20600 Bastia<br>
+            E-mail : <a href="mailto:lisandrumattei@gmail.com">lisandrumattei@gmail.com</a><br>
+            WhatsApp / Tél : <a href="tel:+33627573936">+33 6 27 57 39 36</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact & réservation</h2>
+        <div class="grid-2">
+          <form class="card" id="contactForm" aria-label="Formulaire de contact">
+            <div><label for="nom">Nom</label><input id="nom" name="nom" required autocomplete="name" placeholder="Votre nom"></div>
+            <div><label for="email">E-mail</label><input id="email" type="email" name="email" required autocomplete="email" placeholder="vous@exemple.fr"></div>
+            <div><label for="prestation">Prestation</label>
+              <select id="prestation" name="prestation" required>
+                <option value="" disabled selected>Choisir…</option>
+                <option>Profilage complet – 285 €</option>
+                <option>Profilage lactate – 185 €</option>
+                <option>Suivi / consultation – sur devis</option>
+              </select>
+            </div>
+            <div><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Vos objectifs, disponibilités, sport pratiqué…"></textarea></div>
+            <div><input type="checkbox" id="rgpd" required> <label for="rgpd">J’accepte que mes informations soient utilisées pour me recontacter (RGPD).</label></div>
+            <button class="cta" type="submit">Envoyer la demande</button>
+            <p id="ok" class="notice" hidden>Merci ! Votre demande a bien été envoyée.</p>
+          </form>
+          <div class="card" style="padding:18px">
+            <h3>Informations pratiques</h3>
+            <ul>
+              <li>Bastia et déplacements en Corse.</li>
+              <li>Modes de paiement : CB, virement, espèces.</li>
+              <li>Créneaux : du lundi au vendredi, 9h–19h.</li>
+              <li>Lieu au choix : terrain, domicile, cabinet.</li>
+              <li>Matériel fourni, sauf vélo personnel si nécessaire.</li>
+            </ul>
+            <p class="muted">Besoin d’une séance de groupe (club) ? <a href="mailto:lisandrumattei@gmail.com">Contactez-moi</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="year"></span> Dr Alexandre Mattei – Profilage physiologique. Tous droits réservés.</p>
+      <p class="notice">Tarifs TTC : Profilage complet 285 € ; Profilage lactate 185 €.
+        <br><a href="mentions-legales.html">Mentions légales</a> • <a href="politique-confidentialite.html">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Formulaire → Google Sheet (colle ici l’URL de ton Apps Script à la place de XXXXX)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = { nom: form.nom.value, email: form.email.value, prestation: form.prestation.value, message: form.message.value };
+      try {
+        await fetch("XXXXX_COLLE_TON_URL_APPS_SCRIPT_XXXXX", {
+          method: "POST", mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+        document.getElementById('ok').hidden = false;
+        form.reset();
+      } catch (err) { alert("Une erreur est survenue. Réessayez plus tard."); }
+    });
+  </script>
+</body>
+</html>
